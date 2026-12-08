@@ -1,0 +1,33 @@
+experiment:
+  name: RD4AD-WRN50-5Cat
+  description: Cross-paradigm CNN reverse distillation comparison on prior 5-category subset.
+
+data:
+  img_size: 256
+  resize_mode: direct_full_image_bilinear_no_center_crop
+  categories: [carpet, grid, screw, transistor, cable]
+
+model:
+  arch: rd4ad
+  encoder_name: wide_resnet50_2
+  pretrained: true
+
+train:
+  seed: 42
+  epochs: 100
+  batch_size: 16
+  grad_accum: 1
+  lr: 5.0e-3
+  weight_decay: 1.0e-4
+  warmup_steps: 50
+  grad_clip: 1.0
+  amp: true
+  num_workers: 2
+  log_every: 100
+  checkpoint_rule: final_step_only
+
+eval:
+  batch_size: 16
+  num_workers: 2
+  gaussian_sigma_at_input: 4.0
+  image_score_mode: max

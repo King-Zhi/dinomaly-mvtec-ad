@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-24T04:59:12.747224+00:00",
+  "run_id": "main_dinomaly",
+  "method": "Dinomaly-ViT-B14-PerCategory",
+  "config_path": "/tmp/project/configs/protocol.yaml",
+  "locked_config_file": "protocol_locked.yaml",
+  "config_sha256": "32b9f6f3969641de0afa19d038dac7c71d2ecb2a5ce9ed33a97360a1d1ebdeb3",
+  "course_metrics_sha256": "23c3f1e9150ed02fba8a5f6091d1a974f8417a8af2e647fe96aef3f9512736d7",
+  "course_check_metrics_sha256": "3893505d23ff002835a1947c764acc944459b65e46f5352f5ed4b787e3cbc633",
+  "locked_scoring_protocol": {
+    "categories": [
+      "bottle",
+      "cable",
+      "capsule",
+      "carpet",
+      "grid",
+      "hazelnut",
+      "leather",
+      "metal_nut",
+      "pill",
+      "screw",
+      "tile",
+      "toothbrush",
+      "transistor",
+      "wood",
+      "zipper"
+    ],
+    "img_size": 392,
+    "resize_mode": "direct_full_image_bilinear_no_center_crop",
+    "restore_mode": "bilinear",
+    "align_corners": false,
+    "gaussian_sigma_at_input": 4.0,
+    "image_score_mode": "max",
+    "checkpoint_selection_rule": "final_step_only"
+  },
+  "runtime_versions": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "scikit_learn": "1.6.1",
+    "pillow": "13.0.0",
+    "scipy": "1.16.3",
+    "pyyaml": "6.0.3",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "timm": "1.0.30"
+  },
+  "checkpoints": {
+    "bottle": {
+      "relative_path": "checkpoints/bottle/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "877a7d6894c58c9df56c211f9f17839a7730946b43312040409766b50aa3e479"
+    },
+    "cable": {
+      "relative_path": "checkpoints/cable/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "a061d92c87f36ae93272d68ee5c5bfa5dbe83d4b9b4451321606583393e496c5"
+    },
+    "capsule": {
+      "relative_path": "checkpoints/capsule/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "8d1d13187536f19510ee2a0f86ad42bcbad7f9dad3f9864394217e80fc246eca"
+    },
+    "carpet": {
+      "relative_path": "checkpoints/carpet/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "8d54e56054bb7d14ec46d5ef8aafa2e42d6f9290cf947206d0056caf4c2cd24d"
+    },
+    "grid": {
+      "relative_path": "checkpoints/grid/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "22247691a5530de656c59e7d099adccd8149c28738cf6e13449b335e0d9df7f1"
+    },
+    "hazelnut": {
+      "relative_path": "checkpoints/hazelnut/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "cca2d529486b5f8ae493245f3a5d46f4f96432d8b7f0a57264922ee4336c9f90"
+    },
+    "leather": {
+      "relative_path": "checkpoints/leather/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "25e43a92aea640b7db47978444c9140eba3395e0d1cda16fa8190e0109c19f82"
+    },
+    "metal_nut": {
+      "relative_path": "checkpoints/metal_nut/final.pth",
+      "size_bytes": 245728547,
+      "sha256": "f6b9b4685eb7ed418b16aca60db28252a53a7e9c19ccdf32cd9c2ff89f8426fd"
+    },
+    "pill": {
+      "relative_path": "checkpoints/pill/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "69bd60bdb7fb4ed8e72c2d4f8a933305e7698d325a449832328fa7f23c98d9aa"
+    },
+    "screw": {
+      "relative_path": "checkpoints/screw/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "5759563f4707df8608592a23dad1052868fe68da57863408807f2a40bc3b7d2b"
+    },
+    "tile": {
+      "relative_path": "checkpoints/tile/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "fbf927bc80cc8e14efc9f674c62dad3612b9c59171aba86bd21b749b2736362a"
+    },
+    "toothbrush": {
+      "relative_path": "checkpoints/toothbrush/final.pth",
+      "size_bytes": 245728547,
+      "sha256": "8910c6d2f7a6a513ec85a0b37f1cefb18fa44eb133ebeaa328c28e9f7598368b"
+    },
+    "transistor": {
+      "relative_path": "checkpoints/transistor/final.pth",
+      "size_bytes": 245728547,
+      "sha256": "56641650fd172d0de45d3027a794f75637fe1148f011083c33a266768f40fa54"
+    },
+    "wood": {
+      "relative_path": "checkpoints/wood/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "3f9480d3c7c9f07b1eb2364fbbfe86f512da6ae41956a8c39e2439f13180ec56"
+    },
+    "zipper": {
+      "relative_path": "checkpoints/zipper/final.pth",
+      "size_bytes": 245728483,
+      "sha256": "2453a09c4065cb37a07946b87635675566708947f96deef908e13f443ae8e352"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "category": "tile",
+  "n_images": 117,
+  "n_good": 33,
+  "n_defect": 84,
+  "n_pixels": 82555200,
+  "image_auroc": 1.0,
+  "pixel_auroc": 0.9775810362902858,
+  "image_auroc_4dp": "1.0000",
+  "pixel_auroc_4dp": "0.9776",
+  "infer_eval_seconds": 44.71,
+  "peak_rss_mb": 6393.6
+}

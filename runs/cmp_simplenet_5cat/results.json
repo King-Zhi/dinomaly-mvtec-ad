@@ -1,0 +1,88 @@
+{
+  "run_id": "cmp_simplenet_5cat",
+  "method": "SimpleNet-WRN50-5Cat",
+  "manifest_sha256": "5b44d29df142d857082596e9be929f6c2dc801ae9f2a2bb04a25242aedacc01c",
+  "status": "complete",
+  "expected_categories": [
+    "carpet",
+    "grid",
+    "screw",
+    "transistor",
+    "cable"
+  ],
+  "missing_categories": [],
+  "classes": {
+    "carpet": {
+      "category": "carpet",
+      "n_images": 117,
+      "n_good": 28,
+      "n_defect": 89,
+      "n_pixels": 122683392,
+      "image_auroc": 0.985553772070626,
+      "pixel_auroc": 0.9820908881459763,
+      "image_auroc_4dp": "0.9856",
+      "pixel_auroc_4dp": "0.9821",
+      "infer_eval_seconds": 57.53,
+      "peak_rss_mb": 8955.1
+    },
+    "grid": {
+      "category": "grid",
+      "n_images": 78,
+      "n_good": 21,
+      "n_defect": 57,
+      "n_pixels": 81788928,
+      "image_auroc": 0.949874686716792,
+      "pixel_auroc": 0.8951608764650291,
+      "image_auroc_4dp": "0.9499",
+      "pixel_auroc_4dp": "0.8952",
+      "infer_eval_seconds": 36.47,
+      "peak_rss_mb": 6410.29
+    },
+    "screw": {
+      "category": "screw",
+      "n_images": 160,
+      "n_good": 41,
+      "n_defect": 119,
+      "n_pixels": 167772160,
+      "image_auroc": 0.7446197991391679,
+      "pixel_auroc": 0.7784897056652533,
+      "image_auroc_4dp": "0.7446",
+      "pixel_auroc_4dp": "0.7785",
+      "infer_eval_seconds": 80.27,
+      "peak_rss_mb": 11329.09
+    },
+    "transistor": {
+      "category": "transistor",
+      "n_images": 100,
+      "n_good": 60,
+      "n_defect": 40,
+      "n_pixels": 104857600,
+      "image_auroc": 0.8725,
+      "pixel_auroc": 0.8892985653936686,
+      "image_auroc_4dp": "0.8725",
+      "pixel_auroc_4dp": "0.8893",
+      "infer_eval_seconds": 52.41,
+      "peak_rss_mb": 7845.68
+    },
+    "cable": {
+      "category": "cable",
+      "n_images": 150,
+      "n_good": 58,
+      "n_defect": 92,
+      "n_pixels": 157286400,
+      "image_auroc": 0.9285982008995503,
+      "pixel_auroc": 0.8970827786725686,
+      "image_auroc_4dp": "0.9286",
+      "pixel_auroc_4dp": "0.8971",
+      "infer_eval_seconds": 79.8,
+      "peak_rss_mb": 10929.57
+    }
+  },
+  "macro": {
+    "num_categories": 5,
+    "image_auroc": 0.8962292917652273,
+    "pixel_auroc": 0.8884245628684992,
+    "image_auroc_4dp": "0.8962",
+    "pixel_auroc_4dp": "0.8884"
+  }
+}

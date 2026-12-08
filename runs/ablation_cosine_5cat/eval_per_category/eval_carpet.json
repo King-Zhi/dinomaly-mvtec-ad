@@ -1,0 +1,13 @@
+{
+  "category": "carpet",
+  "n_images": 117,
+  "n_good": 28,
+  "n_defect": 89,
+  "n_pixels": 122683392,
+  "image_auroc": 0.9995987158908507,
+  "pixel_auroc": 0.9943627200746749,
+  "image_auroc_4dp": "0.9996",
+  "pixel_auroc_4dp": "0.9944",
+  "infer_eval_seconds": 60.58,
+  "peak_rss_mb": 8742.36
+}

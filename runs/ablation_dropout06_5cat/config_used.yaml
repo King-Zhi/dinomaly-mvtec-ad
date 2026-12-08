@@ -1,0 +1,53 @@
+experiment:
+  name: Dinomaly-Dropout0.6-5Cat
+  description: Ablation A2 — Excessive bottleneck dropout (p=0.6) on prior 5-category
+    subset.
+data:
+  img_size: 392
+  resize_mode: direct_full_image_bilinear_no_center_crop
+  categories:
+  - carpet
+  - grid
+  - screw
+  - transistor
+  - cable
+model:
+  arch: dinomaly
+  encoder_name: vit_base_patch14_reg4_dinov2.lvd142m
+  pretrained: true
+  target_layers:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  decoder_depth: 8
+  bottleneck_dropout: 0.6
+  attention_type: linear
+  loss_type: hard_cosine
+  hm_p_final: 0.9
+  hm_warmup_steps: 200
+  hm_factor: 0.1
+train:
+  seed: 42
+  optimizer: stable_adamw
+  min_lr_ratio: 0.1
+  steps: 1000
+  batch_size: 8
+  grad_accum: 2
+  lr: 0.002
+  weight_decay: 0.0001
+  warmup_steps: 100
+  grad_clip: 1.0
+  amp: true
+  num_workers: 2
+  log_every: 100
+  checkpoint_rule: final_step_only
+eval:
+  batch_size: 16
+  num_workers: 2
+  gaussian_sigma_at_input: 4.0
+  image_score_mode: max

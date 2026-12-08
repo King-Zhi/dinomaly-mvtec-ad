@@ -1,0 +1,13 @@
+{
+  "category": "capsule",
+  "n_images": 132,
+  "n_good": 23,
+  "n_defect": 109,
+  "n_pixels": 132000000,
+  "image_auroc": 0.9796569605105705,
+  "pixel_auroc": 0.9901559281366068,
+  "image_auroc_4dp": "0.9797",
+  "pixel_auroc_4dp": "0.9902",
+  "infer_eval_seconds": 66.43,
+  "peak_rss_mb": 9242.01
+}

@@ -1,0 +1,13 @@
+{
+  "category": "zipper",
+  "n_images": 151,
+  "n_good": 32,
+  "n_defect": 119,
+  "n_pixels": 158334976,
+  "image_auroc": 1.0,
+  "pixel_auroc": 0.9910337620505589,
+  "image_auroc_4dp": "1.0000",
+  "pixel_auroc_4dp": "0.9910",
+  "infer_eval_seconds": 78.58,
+  "peak_rss_mb": 10819.25
+}

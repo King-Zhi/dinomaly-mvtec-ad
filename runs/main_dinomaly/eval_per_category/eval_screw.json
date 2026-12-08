@@ -1,0 +1,13 @@
+{
+  "category": "screw",
+  "n_images": 160,
+  "n_good": 41,
+  "n_defect": 119,
+  "n_pixels": 167772160,
+  "image_auroc": 0.9780692764910842,
+  "pixel_auroc": 0.996011976101235,
+  "image_auroc_4dp": "0.9781",
+  "pixel_auroc_4dp": "0.9960",
+  "infer_eval_seconds": 81.69,
+  "peak_rss_mb": 11347.61
+}

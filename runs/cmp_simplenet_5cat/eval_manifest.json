@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-24T04:44:02.124797+00:00",
+  "run_id": "cmp_simplenet_5cat",
+  "method": "SimpleNet-WRN50-5Cat",
+  "config_path": "/tmp/project/configs/ablations/cmp_simplenet_5cat.yaml",
+  "locked_config_file": "protocol_locked.yaml",
+  "config_sha256": "da08a8672e5cb910423a3d5fe4823f8e427530405cb720b576833a2fddfd7169",
+  "course_metrics_sha256": "23c3f1e9150ed02fba8a5f6091d1a974f8417a8af2e647fe96aef3f9512736d7",
+  "course_check_metrics_sha256": "3893505d23ff002835a1947c764acc944459b65e46f5352f5ed4b787e3cbc633",
+  "locked_scoring_protocol": {
+    "categories": [
+      "carpet",
+      "grid",
+      "screw",
+      "transistor",
+      "cable"
+    ],
+    "img_size": 256,
+    "resize_mode": "direct_full_image_bilinear_no_center_crop",
+    "restore_mode": "bilinear",
+    "align_corners": false,
+    "gaussian_sigma_at_input": 4.0,
+    "image_score_mode": "max",
+    "checkpoint_selection_rule": "final_step_only"
+  },
+  "runtime_versions": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "scikit_learn": "1.6.1",
+    "pillow": "13.0.0",
+    "scipy": "1.16.3",
+    "pyyaml": "6.0.3",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "timm": "1.0.30"
+  },
+  "checkpoints": {
+    "carpet": {
+      "relative_path": "checkpoints/carpet/final.pth",
+      "size_bytes": 15763360,
+      "sha256": "c728f1cac5caf56143f26a73038aadea1b82241adb9f48b2f0f695f8523f013e"
+    },
+    "grid": {
+      "relative_path": "checkpoints/grid/final.pth",
+      "size_bytes": 15763360,
+      "sha256": "78cf371f9ec6ee389ebeaa354ecbd57bd302eeffb946378f5e3f6b57f7feeb74"
+    },
+    "screw": {
+      "relative_path": "checkpoints/screw/final.pth",
+      "size_bytes": 15763360,
+      "sha256": "1ca88532332f8c3ca9519566ee4cd69a08d21f3153da4b6e732afe9b100791ec"
+    },
+    "transistor": {
+      "relative_path": "checkpoints/transistor/final.pth",
+      "size_bytes": 15763360,
+      "sha256": "c4f3ce3fa409a5c39b539f776be45a43eb71e85265d1abd3f784dfa013de04d3"
+    },
+    "cable": {
+      "relative_path": "checkpoints/cable/final.pth",
+      "size_bytes": 15763360,
+      "sha256": "b07677bb81c50f5bfea08ded45e8bc4011a79843200b3668abc1d47f9b0f2985"
+    }
+  }
+}

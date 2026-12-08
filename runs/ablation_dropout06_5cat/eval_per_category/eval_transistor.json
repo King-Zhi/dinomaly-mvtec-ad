@@ -1,0 +1,13 @@
+{
+  "category": "transistor",
+  "n_images": 100,
+  "n_good": 60,
+  "n_defect": 40,
+  "n_pixels": 104857600,
+  "image_auroc": 0.9974999999999999,
+  "pixel_auroc": 0.9454219820655426,
+  "image_auroc_4dp": "0.9975",
+  "pixel_auroc_4dp": "0.9454",
+  "infer_eval_seconds": 53.46,
+  "peak_rss_mb": 7731.29
+}

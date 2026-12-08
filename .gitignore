@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Model checkpoints, raw caches, archives, and intermediate binaries
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.zip
+*.tar
+*.gz
+
+# Heavy visual dumps & cloud pull bundles
+runs/kaggle_*/
+runs/*/qualitative/
+runs/*/checkpoints/
+runs/*/figures/
+runs/presentation_5min_script.md
+runs/report_figures/fig7_ppt_qualitative.png
+
+# Course assignment PDF & local document-build helpers
+course/AD_assignment.pdf
+scripts/build_report_docx.py
+scripts/build_presentation_pptx.py
+scripts/generate_ppt_qualitative.py

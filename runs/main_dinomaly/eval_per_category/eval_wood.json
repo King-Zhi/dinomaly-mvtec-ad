@@ -1,0 +1,13 @@
+{
+  "category": "wood",
+  "n_images": 79,
+  "n_good": 19,
+  "n_defect": 60,
+  "n_pixels": 82837504,
+  "image_auroc": 0.9956140350877194,
+  "pixel_auroc": 0.9743566222151051,
+  "image_auroc_4dp": "0.9956",
+  "pixel_auroc_4dp": "0.9744",
+  "infer_eval_seconds": 41.05,
+  "peak_rss_mb": 6343.38
+}

@@ -1,0 +1,36 @@
+experiment:
+  name: SimpleNet-WRN50-5Cat
+  description: Cross-paradigm noisy discriminator comparison (strict final epoch, no test selection) on prior 5-category subset.
+
+data:
+  img_size: 256
+  resize_mode: direct_full_image_bilinear_no_center_crop
+  categories: [carpet, grid, screw, transistor, cable]
+
+model:
+  arch: simplenet
+  encoder_name: wide_resnet50_2
+  pretrained: true
+  noise_std: 0.015
+  th_pos: 0.5
+  th_neg: -0.5
+
+train:
+  seed: 42
+  epochs: 100
+  batch_size: 16
+  grad_accum: 1
+  lr: 1.0e-4
+  weight_decay: 1.0e-5
+  warmup_steps: 50
+  grad_clip: 1.0
+  amp: true
+  num_workers: 2
+  log_every: 100
+  checkpoint_rule: final_step_only
+
+eval:
+  batch_size: 16
+  num_workers: 2
+  gaussian_sigma_at_input: 4.0
+  image_score_mode: max

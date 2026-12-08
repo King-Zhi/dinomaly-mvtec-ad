@@ -1,0 +1,618 @@
+{
+  "cmp_rd4ad_5cat": {
+    "run_id": "cmp_rd4ad_5cat",
+    "method": "RD4AD-WRN50-5Cat",
+    "manifest_sha256": "5517c6781b13acb4132d3ef13f00f89df69a180258ee465f2f93e5e44ce390c7",
+    "status": "complete",
+    "expected_categories": [
+      "carpet",
+      "grid",
+      "screw",
+      "transistor",
+      "cable"
+    ],
+    "missing_categories": [],
+    "classes": {
+      "carpet": {
+        "category": "carpet",
+        "n_images": 117,
+        "n_good": 28,
+        "n_defect": 89,
+        "n_pixels": 122683392,
+        "image_auroc": 0.9939807383627608,
+        "pixel_auroc": 0.9909547958809469,
+        "image_auroc_4dp": "0.9940",
+        "pixel_auroc_4dp": "0.9910",
+        "infer_eval_seconds": 62.04,
+        "peak_rss_mb": 8630.85
+      },
+      "grid": {
+        "category": "grid",
+        "n_images": 78,
+        "n_good": 21,
+        "n_defect": 57,
+        "n_pixels": 81788928,
+        "image_auroc": 0.9941520467836258,
+        "pixel_auroc": 0.990880042429871,
+        "image_auroc_4dp": "0.9942",
+        "pixel_auroc_4dp": "0.9909",
+        "infer_eval_seconds": 39.76,
+        "peak_rss_mb": 6248.37
+      },
+      "screw": {
+        "category": "screw",
+        "n_images": 160,
+        "n_good": 41,
+        "n_defect": 119,
+        "n_pixels": 167772160,
+        "image_auroc": 0.9760196761631482,
+        "pixel_auroc": 0.993811279043194,
+        "image_auroc_4dp": "0.9760",
+        "pixel_auroc_4dp": "0.9938",
+        "infer_eval_seconds": 81.0,
+        "peak_rss_mb": 11269.18
+      },
+      "transistor": {
+        "category": "transistor",
+        "n_images": 100,
+        "n_good": 60,
+        "n_defect": 40,
+        "n_pixels": 104857600,
+        "image_auroc": 0.9833333333333334,
+        "pixel_auroc": 0.9145297930607519,
+        "image_auroc_4dp": "0.9833",
+        "pixel_auroc_4dp": "0.9145",
+        "infer_eval_seconds": 52.14,
+        "peak_rss_mb": 7589.73
+      },
+      "cable": {
+        "category": "cable",
+        "n_images": 150,
+        "n_good": 58,
+        "n_defect": 92,
+        "n_pixels": 157286400,
+        "image_auroc": 0.9848200899550226,
+        "pixel_auroc": 0.978013636898981,
+        "image_auroc_4dp": "0.9848",
+        "pixel_auroc_4dp": "0.9780",
+        "infer_eval_seconds": 80.85,
+        "peak_rss_mb": 10650.98
+      }
+    },
+    "macro": {
+      "num_categories": 5,
+      "image_auroc": 0.9864611769195781,
+      "pixel_auroc": 0.973637909462749,
+      "image_auroc_4dp": "0.9865",
+      "pixel_auroc_4dp": "0.9736"
+    }
+  },
+  "cmp_simplenet_5cat": {
+    "run_id": "cmp_simplenet_5cat",
+    "method": "SimpleNet-WRN50-5Cat",
+    "manifest_sha256": "5b44d29df142d857082596e9be929f6c2dc801ae9f2a2bb04a25242aedacc01c",
+    "status": "complete",
+    "expected_categories": [
+      "carpet",
+      "grid",
+      "screw",
+      "transistor",
+      "cable"
+    ],
+    "missing_categories": [],
+    "classes": {
+      "carpet": {
+        "category": "carpet",
+        "n_images": 117,
+        "n_good": 28,
+        "n_defect": 89,
+        "n_pixels": 122683392,
+        "image_auroc": 0.985553772070626,
+        "pixel_auroc": 0.9820908881459763,
+        "image_auroc_4dp": "0.9856",
+        "pixel_auroc_4dp": "0.9821",
+        "infer_eval_seconds": 57.53,
+        "peak_rss_mb": 8955.1
+      },
+      "grid": {
+        "category": "grid",
+        "n_images": 78,
+        "n_good": 21,
+        "n_defect": 57,
+        "n_pixels": 81788928,
+        "image_auroc": 0.949874686716792,
+        "pixel_auroc": 0.8951608764650291,
+        "image_auroc_4dp": "0.9499",
+        "pixel_auroc_4dp": "0.8952",
+        "infer_eval_seconds": 36.47,
+        "peak_rss_mb": 6410.29
+      },
+      "screw": {
+        "category": "screw",
+        "n_images": 160,
+        "n_good": 41,
+        "n_defect": 119,
+        "n_pixels": 167772160,
+        "image_auroc": 0.7446197991391679,
+        "pixel_auroc": 0.7784897056652533,
+        "image_auroc_4dp": "0.7446",
+        "pixel_auroc_4dp": "0.7785",
+        "infer_eval_seconds": 80.27,
+        "peak_rss_mb": 11329.09
+      },
+      "transistor": {
+        "category": "transistor",
+        "n_images": 100,
+        "n_good": 60,
+        "n_defect": 40,
+        "n_pixels": 104857600,
+        "image_auroc": 0.8725,
+        "pixel_auroc": 0.8892985653936686,
+        "image_auroc_4dp": "0.8725",
+        "pixel_auroc_4dp": "0.8893",
+        "infer_eval_seconds": 52.41,
+        "peak_rss_mb": 7845.68
+      },
+      "cable": {
+        "category": "cable",
+        "n_images": 150,
+        "n_good": 58,
+        "n_defect": 92,
+        "n_pixels": 157286400,
+        "image_auroc": 0.9285982008995503,
+        "pixel_auroc": 0.8970827786725686,
+        "image_auroc_4dp": "0.9286",
+        "pixel_auroc_4dp": "0.8971",
+        "infer_eval_seconds": 79.8,
+        "peak_rss_mb": 10929.57
+      }
+    },
+    "macro": {
+      "num_categories": 5,
+      "image_auroc": 0.8962292917652273,
+      "pixel_auroc": 0.8884245628684992,
+      "image_auroc_4dp": "0.8962",
+      "pixel_auroc_4dp": "0.8884"
+    }
+  },
+  "ablation_dropout0_5cat": {
+    "run_id": "ablation_dropout0_5cat",
+    "method": "Dinomaly-Dropout0.0-5Cat",
+    "manifest_sha256": "a677ac3b6938e63ab85fd8c2a38243a6bee77e5c9e4ce4a644a0c755d94ccd01",
+    "status": "complete",
+    "expected_categories": [
+      "carpet",
+      "grid",
+      "screw",
+      "transistor",
+      "cable"
+    ],
+    "missing_categories": [],
+    "classes": {
+      "carpet": {
+        "category": "carpet",
+        "n_images": 117,
+        "n_good": 28,
+        "n_defect": 89,
+        "n_pixels": 122683392,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.9944510765404229,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9945",
+        "infer_eval_seconds": 65.39,
+        "peak_rss_mb": 8758.9
+      },
+      "grid": {
+        "category": "grid",
+        "n_images": 78,
+        "n_good": 21,
+        "n_defect": 57,
+        "n_pixels": 81788928,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.9942509030300841,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9943",
+        "infer_eval_seconds": 42.68,
+        "peak_rss_mb": 6349.49
+      },
+      "screw": {
+        "category": "screw",
+        "n_images": 160,
+        "n_good": 41,
+        "n_defect": 119,
+        "n_pixels": 167772160,
+        "image_auroc": 0.9715105554416889,
+        "pixel_auroc": 0.9959221082771119,
+        "image_auroc_4dp": "0.9715",
+        "pixel_auroc_4dp": "0.9959",
+        "infer_eval_seconds": 88.36,
+        "peak_rss_mb": 11353.46
+      },
+      "transistor": {
+        "category": "transistor",
+        "n_images": 100,
+        "n_good": 60,
+        "n_defect": 40,
+        "n_pixels": 104857600,
+        "image_auroc": 0.9925,
+        "pixel_auroc": 0.9458230627194022,
+        "image_auroc_4dp": "0.9925",
+        "pixel_auroc_4dp": "0.9458",
+        "infer_eval_seconds": 56.52,
+        "peak_rss_mb": 7705.73
+      },
+      "cable": {
+        "category": "cable",
+        "n_images": 150,
+        "n_good": 58,
+        "n_defect": 92,
+        "n_pixels": 157286400,
+        "image_auroc": 0.9883808095952025,
+        "pixel_auroc": 0.9803747781800803,
+        "image_auroc_4dp": "0.9884",
+        "pixel_auroc_4dp": "0.9804",
+        "infer_eval_seconds": 83.48,
+        "peak_rss_mb": 10754.57
+      }
+    },
+    "macro": {
+      "num_categories": 5,
+      "image_auroc": 0.9904782730073783,
+      "pixel_auroc": 0.9821643857494203,
+      "image_auroc_4dp": "0.9905",
+      "pixel_auroc_4dp": "0.9822"
+    }
+  },
+  "ablation_dropout06_5cat": {
+    "run_id": "ablation_dropout06_5cat",
+    "method": "Dinomaly-Dropout0.6-5Cat",
+    "manifest_sha256": "65a57b8529283ab15257bb23462127a3a9ed51f69fbe65543fe4571719fd59eb",
+    "status": "complete",
+    "expected_categories": [
+      "carpet",
+      "grid",
+      "screw",
+      "transistor",
+      "cable"
+    ],
+    "missing_categories": [],
+    "classes": {
+      "carpet": {
+        "category": "carpet",
+        "n_images": 117,
+        "n_good": 28,
+        "n_defect": 89,
+        "n_pixels": 122683392,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.9945964279340559,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9946",
+        "infer_eval_seconds": 61.31,
+        "peak_rss_mb": 8746.04
+      },
+      "grid": {
+        "category": "grid",
+        "n_images": 78,
+        "n_good": 21,
+        "n_defect": 57,
+        "n_pixels": 81788928,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.995296007323764,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9953",
+        "infer_eval_seconds": 40.77,
+        "peak_rss_mb": 6346.06
+      },
+      "screw": {
+        "category": "screw",
+        "n_images": 160,
+        "n_good": 41,
+        "n_defect": 119,
+        "n_pixels": 167772160,
+        "image_auroc": 0.9815535970485756,
+        "pixel_auroc": 0.9961358511776096,
+        "image_auroc_4dp": "0.9816",
+        "pixel_auroc_4dp": "0.9961",
+        "infer_eval_seconds": 85.4,
+        "peak_rss_mb": 11353.91
+      },
+      "transistor": {
+        "category": "transistor",
+        "n_images": 100,
+        "n_good": 60,
+        "n_defect": 40,
+        "n_pixels": 104857600,
+        "image_auroc": 0.9974999999999999,
+        "pixel_auroc": 0.9454219820655426,
+        "image_auroc_4dp": "0.9975",
+        "pixel_auroc_4dp": "0.9454",
+        "infer_eval_seconds": 53.46,
+        "peak_rss_mb": 7731.29
+      },
+      "cable": {
+        "category": "cable",
+        "n_images": 150,
+        "n_good": 58,
+        "n_defect": 92,
+        "n_pixels": 157286400,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.988882931517397,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9889",
+        "infer_eval_seconds": 80.2,
+        "peak_rss_mb": 10789.93
+      }
+    },
+    "macro": {
+      "num_categories": 5,
+      "image_auroc": 0.9958107194097151,
+      "pixel_auroc": 0.9840666400036738,
+      "image_auroc_4dp": "0.9958",
+      "pixel_auroc_4dp": "0.9841"
+    }
+  },
+  "ablation_softmax_5cat": {
+    "run_id": "ablation_softmax_5cat",
+    "method": "Dinomaly-SoftmaxAttn-5Cat",
+    "manifest_sha256": "2d6da6189a8a61773edf7d63f58e1bf7011e61a6a0dfae87fc865a7222ab0b7b",
+    "status": "complete",
+    "expected_categories": [
+      "carpet",
+      "grid",
+      "screw",
+      "transistor",
+      "cable"
+    ],
+    "missing_categories": [],
+    "classes": {
+      "carpet": {
+        "category": "carpet",
+        "n_images": 117,
+        "n_good": 28,
+        "n_defect": 89,
+        "n_pixels": 122683392,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.9946612244798425,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9947",
+        "infer_eval_seconds": 60.09,
+        "peak_rss_mb": 8694.39
+      },
+      "grid": {
+        "category": "grid",
+        "n_images": 78,
+        "n_good": 21,
+        "n_defect": 57,
+        "n_pixels": 81788928,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.994881205788003,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9949",
+        "infer_eval_seconds": 39.82,
+        "peak_rss_mb": 6295.67
+      },
+      "screw": {
+        "category": "screw",
+        "n_images": 160,
+        "n_good": 41,
+        "n_defect": 119,
+        "n_pixels": 167772160,
+        "image_auroc": 0.9803238368518139,
+        "pixel_auroc": 0.996130782456687,
+        "image_auroc_4dp": "0.9803",
+        "pixel_auroc_4dp": "0.9961",
+        "infer_eval_seconds": 83.31,
+        "peak_rss_mb": 11301.5
+      },
+      "transistor": {
+        "category": "transistor",
+        "n_images": 100,
+        "n_good": 60,
+        "n_defect": 40,
+        "n_pixels": 104857600,
+        "image_auroc": 0.9937499999999999,
+        "pixel_auroc": 0.9452321939044125,
+        "image_auroc_4dp": "0.9937",
+        "pixel_auroc_4dp": "0.9452",
+        "infer_eval_seconds": 52.79,
+        "peak_rss_mb": 7654.87
+      },
+      "cable": {
+        "category": "cable",
+        "n_images": 150,
+        "n_good": 58,
+        "n_defect": 92,
+        "n_pixels": 157286400,
+        "image_auroc": 0.9983133433283358,
+        "pixel_auroc": 0.9858251082093625,
+        "image_auroc_4dp": "0.9983",
+        "pixel_auroc_4dp": "0.9858",
+        "infer_eval_seconds": 79.32,
+        "peak_rss_mb": 10738.24
+      }
+    },
+    "macro": {
+      "num_categories": 5,
+      "image_auroc": 0.9944774360360299,
+      "pixel_auroc": 0.9833461029676615,
+      "image_auroc_4dp": "0.9945",
+      "pixel_auroc_4dp": "0.9833"
+    }
+  },
+  "ablation_cosine_5cat": {
+    "run_id": "ablation_cosine_5cat",
+    "method": "Dinomaly-UniformCosine-5Cat",
+    "manifest_sha256": "724097d125857f7f929f245756f6de5aa1056f8d87980a7128e50e93d037910f",
+    "status": "complete",
+    "expected_categories": [
+      "carpet",
+      "grid",
+      "screw",
+      "transistor",
+      "cable"
+    ],
+    "missing_categories": [],
+    "classes": {
+      "carpet": {
+        "category": "carpet",
+        "n_images": 117,
+        "n_good": 28,
+        "n_defect": 89,
+        "n_pixels": 122683392,
+        "image_auroc": 0.9995987158908507,
+        "pixel_auroc": 0.9943627200746749,
+        "image_auroc_4dp": "0.9996",
+        "pixel_auroc_4dp": "0.9944",
+        "infer_eval_seconds": 60.58,
+        "peak_rss_mb": 8742.36
+      },
+      "grid": {
+        "category": "grid",
+        "n_images": 78,
+        "n_good": 21,
+        "n_defect": 57,
+        "n_pixels": 81788928,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.9948234141638866,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9948",
+        "infer_eval_seconds": 40.25,
+        "peak_rss_mb": 6346.25
+      },
+      "screw": {
+        "category": "screw",
+        "n_images": 160,
+        "n_good": 41,
+        "n_defect": 119,
+        "n_pixels": 167772160,
+        "image_auroc": 0.9702807952449273,
+        "pixel_auroc": 0.995332470002517,
+        "image_auroc_4dp": "0.9703",
+        "pixel_auroc_4dp": "0.9953",
+        "infer_eval_seconds": 86.91,
+        "peak_rss_mb": 11352.93
+      },
+      "transistor": {
+        "category": "transistor",
+        "n_images": 100,
+        "n_good": 60,
+        "n_defect": 40,
+        "n_pixels": 104857600,
+        "image_auroc": 0.9908333333333333,
+        "pixel_auroc": 0.9438333665719696,
+        "image_auroc_4dp": "0.9908",
+        "pixel_auroc_4dp": "0.9438",
+        "infer_eval_seconds": 56.05,
+        "peak_rss_mb": 7706.22
+      },
+      "cable": {
+        "category": "cable",
+        "n_images": 150,
+        "n_good": 58,
+        "n_defect": 92,
+        "n_pixels": 157286400,
+        "image_auroc": 0.998688155922039,
+        "pixel_auroc": 0.9853372346088514,
+        "image_auroc_4dp": "0.9987",
+        "pixel_auroc_4dp": "0.9853",
+        "infer_eval_seconds": 82.32,
+        "peak_rss_mb": 10790.05
+      }
+    },
+    "macro": {
+      "num_categories": 5,
+      "image_auroc": 0.99188020007823,
+      "pixel_auroc": 0.9827378410843799,
+      "image_auroc_4dp": "0.9919",
+      "pixel_auroc_4dp": "0.9827"
+    }
+  },
+  "ablation_vits_5cat": {
+    "run_id": "ablation_vits_5cat",
+    "method": "Dinomaly-ViT-S14-5Cat",
+    "manifest_sha256": "5c4b6f3bd1dd4e2328f4e647c416d36dedfb91c3bb577bbac1998c9b8af5d43f",
+    "status": "complete",
+    "expected_categories": [
+      "carpet",
+      "grid",
+      "screw",
+      "transistor",
+      "cable"
+    ],
+    "missing_categories": [],
+    "classes": {
+      "carpet": {
+        "category": "carpet",
+        "n_images": 117,
+        "n_good": 28,
+        "n_defect": 89,
+        "n_pixels": 122683392,
+        "image_auroc": 0.9991974317817015,
+        "pixel_auroc": 0.9954799970338457,
+        "image_auroc_4dp": "0.9992",
+        "pixel_auroc_4dp": "0.9955",
+        "infer_eval_seconds": 56.98,
+        "peak_rss_mb": 8724.62
+      },
+      "grid": {
+        "category": "grid",
+        "n_images": 78,
+        "n_good": 21,
+        "n_defect": 57,
+        "n_pixels": 81788928,
+        "image_auroc": 1.0,
+        "pixel_auroc": 0.9943433348557014,
+        "image_auroc_4dp": "1.0000",
+        "pixel_auroc_4dp": "0.9943",
+        "infer_eval_seconds": 37.2,
+        "peak_rss_mb": 6396.73
+      },
+      "screw": {
+        "category": "screw",
+        "n_images": 160,
+        "n_good": 41,
+        "n_defect": 119,
+        "n_pixels": 167772160,
+        "image_auroc": 0.9292887886862061,
+        "pixel_auroc": 0.9934940377599847,
+        "image_auroc_4dp": "0.9293",
+        "pixel_auroc_4dp": "0.9935",
+        "infer_eval_seconds": 76.61,
+        "peak_rss_mb": 11365.09
+      },
+      "transistor": {
+        "category": "transistor",
+        "n_images": 100,
+        "n_good": 60,
+        "n_defect": 40,
+        "n_pixels": 104857600,
+        "image_auroc": 0.9924999999999999,
+        "pixel_auroc": 0.9439164797386239,
+        "image_auroc_4dp": "0.9925",
+        "pixel_auroc_4dp": "0.9439",
+        "infer_eval_seconds": 48.8,
+        "peak_rss_mb": 7683.12
+      },
+      "cable": {
+        "category": "cable",
+        "n_images": 150,
+        "n_good": 58,
+        "n_defect": 92,
+        "n_pixels": 157286400,
+        "image_auroc": 0.9958770614692654,
+        "pixel_auroc": 0.9874694882603151,
+        "image_auroc_4dp": "0.9959",
+        "pixel_auroc_4dp": "0.9875",
+        "infer_eval_seconds": 72.94,
+        "peak_rss_mb": 10740.05
+      }
+    },
+    "macro": {
+      "num_categories": 5,
+      "image_auroc": 0.9833726563874347,
+      "pixel_auroc": 0.9829406675296941,
+      "image_auroc_4dp": "0.9834",
+      "pixel_auroc_4dp": "0.9829"
+    }
+  }
+}

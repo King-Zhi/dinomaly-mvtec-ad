@@ -1,0 +1,63 @@
+experiment:
+  name: Dinomaly-ViT-B14-PerCategory
+  description: Primary method — per-category Dinomaly (CVPR 2025) with frozen DINOv2-ViT-B/14+reg4
+    and trainable noisy bottleneck + linear-attention decoder.
+data:
+  img_size: 392
+  resize_mode: direct_full_image_bilinear_no_center_crop
+  categories:
+  - bottle
+  - cable
+  - capsule
+  - carpet
+  - grid
+  - hazelnut
+  - leather
+  - metal_nut
+  - pill
+  - screw
+  - tile
+  - toothbrush
+  - transistor
+  - wood
+  - zipper
+model:
+  arch: dinomaly
+  encoder_name: vit_base_patch14_reg4_dinov2.lvd142m
+  pretrained: true
+  target_layers:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  decoder_depth: 8
+  bottleneck_dropout: 0.2
+  attention_type: linear
+  loss_type: hard_cosine
+  hm_p_final: 0.9
+  hm_warmup_steps: 200
+  hm_factor: 0.1
+train:
+  seed: 42
+  optimizer: stable_adamw
+  min_lr_ratio: 0.1
+  steps: 1000
+  batch_size: 8
+  grad_accum: 2
+  lr: 0.002
+  weight_decay: 0.0001
+  warmup_steps: 100
+  grad_clip: 1.0
+  amp: true
+  num_workers: 2
+  log_every: 50
+  checkpoint_rule: final_step_only
+eval:
+  batch_size: 16
+  num_workers: 2
+  gaussian_sigma_at_input: 4.0
+  image_score_mode: max

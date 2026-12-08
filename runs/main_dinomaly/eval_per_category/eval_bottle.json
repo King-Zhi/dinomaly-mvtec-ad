@@ -1,0 +1,13 @@
+{
+  "category": "bottle",
+  "n_images": 83,
+  "n_good": 20,
+  "n_defect": 63,
+  "n_pixels": 67230000,
+  "image_auroc": 1.0,
+  "pixel_auroc": 0.9913912510364631,
+  "image_auroc_4dp": "1.0000",
+  "pixel_auroc_4dp": "0.9914",
+  "infer_eval_seconds": 35.88,
+  "peak_rss_mb": 5686.53
+}

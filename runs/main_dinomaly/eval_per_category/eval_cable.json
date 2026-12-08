@@ -1,0 +1,13 @@
+{
+  "category": "cable",
+  "n_images": 150,
+  "n_good": 58,
+  "n_defect": 92,
+  "n_pixels": 157286400,
+  "image_auroc": 0.9985007496251874,
+  "pixel_auroc": 0.9856890479117487,
+  "image_auroc_4dp": "0.9985",
+  "pixel_auroc_4dp": "0.9857",
+  "infer_eval_seconds": 76.9,
+  "peak_rss_mb": 10731.38
+}

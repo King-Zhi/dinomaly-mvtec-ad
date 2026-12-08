@@ -1,0 +1,13 @@
+{
+  "category": "metal_nut",
+  "n_images": 115,
+  "n_good": 22,
+  "n_defect": 93,
+  "n_pixels": 56350000,
+  "image_auroc": 1.0,
+  "pixel_auroc": 0.9818417843946579,
+  "image_auroc_4dp": "1.0000",
+  "pixel_auroc_4dp": "0.9818",
+  "infer_eval_seconds": 35.44,
+  "peak_rss_mb": 4924.4
+}

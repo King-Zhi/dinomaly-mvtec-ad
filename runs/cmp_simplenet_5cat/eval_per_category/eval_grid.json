@@ -1,0 +1,13 @@
+{
+  "category": "grid",
+  "n_images": 78,
+  "n_good": 21,
+  "n_defect": 57,
+  "n_pixels": 81788928,
+  "image_auroc": 0.949874686716792,
+  "pixel_auroc": 0.8951608764650291,
+  "image_auroc_4dp": "0.9499",
+  "pixel_auroc_4dp": "0.8952",
+  "infer_eval_seconds": 36.47,
+  "peak_rss_mb": 6410.29
+}

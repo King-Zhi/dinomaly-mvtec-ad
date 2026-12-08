@@ -1,0 +1,19 @@
+{
+  "id": "zhiking997x/mvtec-ad-5-category-comparison-and-ablations",
+  "title": "MVTec AD 5-Category Comparison and Ablations",
+  "code_file": "run_ablations.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "zhiking997x/mvtec-ad-course-code",
+    "ipythonx/mvtec-ad"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

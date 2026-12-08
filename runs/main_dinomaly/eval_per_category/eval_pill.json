@@ -1,0 +1,13 @@
+{
+  "category": "pill",
+  "n_images": 167,
+  "n_good": 26,
+  "n_defect": 141,
+  "n_pixels": 106880000,
+  "image_auroc": 0.9882705946535734,
+  "pixel_auroc": 0.9778796407568298,
+  "image_auroc_4dp": "0.9883",
+  "pixel_auroc_4dp": "0.9779",
+  "infer_eval_seconds": 60.69,
+  "peak_rss_mb": 7837.38
+}

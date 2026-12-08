@@ -1,0 +1,13 @@
+{
+  "category": "toothbrush",
+  "n_images": 42,
+  "n_good": 12,
+  "n_defect": 30,
+  "n_pixels": 44040192,
+  "image_auroc": 0.9861111111111112,
+  "pixel_auroc": 0.9922496650232581,
+  "image_auroc_4dp": "0.9861",
+  "pixel_auroc_4dp": "0.9922",
+  "infer_eval_seconds": 22.64,
+  "peak_rss_mb": 4145.73
+}
